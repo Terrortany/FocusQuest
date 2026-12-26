@@ -1,0 +1,204 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dashboard {
+    width: 95%;
+    max-width: 600px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+header {
+    background: #2a2a2a;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.player-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.player-info span {
+    font-size: 1.2em;
+}
+
+progress {
+    width: 100%;
+    height: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    appearance: none;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #4caf50;
+    border-radius: 5px;
+}
+
+progress::-moz-progress-bar {
+    background-color: #4caf50;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+}
+
+.task-section, .daily-goals {
+    margin-bottom: 20px;
+}
+
+.task-section h2, .daily-goals h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #2a2a2a;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+li button {
+    background: none;
+    border: none;
+    color: #4caf50;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: color 0.3s;
+}
+
+li button:hover {
+    color: #45a049;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+form input[type="text"], form select {
+    flex: 1;
+    padding: 10px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: #fff;
+}
+
+form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #4caf50;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #45a049;
+}
+
+.daily-goals input[type="number"] {
+    width: 50px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.daily-goals button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #4caf50;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.daily-goals button:hover {
+    background: #45a049;
+}
+
+.daily-goals p {
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    .player-info span {
+        font-size: 1em;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .task-section h2, .daily-goals h2 {
+        font-size: 1.3em;
+    }
+
+    form input[type="text"], form select {
+        margin-right: 5px;
+    }
+
+    .daily-goals input[type="number"] {
+        width: 40px;
+        margin-right: 5px;
+    }
+}

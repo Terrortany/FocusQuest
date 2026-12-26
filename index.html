@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>FocusQuest</h1>
+            <div class="player-info">
+                <span id="level">Level: 1</span>
+                <span id="xp">XP: 0</span>
+                <progress id="xp-bar" value="0" max="100"></progress>
+            </div>
+        </header>
+        <main>
+            <section class="task-section">
+                <h2>Your Tasks</h2>
+                <ul id="task-list"></ul>
+                <form id="task-form">
+                    <input type="text" id="task-name" placeholder="Task Name" required>
+                    <select id="task-priority" required>
+                        <option value="">Select Priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                    <button type="submit">Add Task</button>
+                </form>
+            </section>
+            <section class="daily-goals">
+                <h2>Daily Goals</h2>
+                <input type="number" id="daily-goal" min="1" placeholder="Set Daily Goal" required>
+                <button id="set-goal">Set Goal</button>
+                <p id="goal-status"></p>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
